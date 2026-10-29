@@ -130,7 +130,7 @@ For example, when your script needs to download a log file from a URL, the `requ
 import requests
 
 # Send a GET request to a website
-response = requests.get("https://example.com")
+response = requests.get("https://github.com/SeshadriRC/python-for-devops/blob/main/Log-files/test_log.txt")
 
 # Print the HTTP status code
 print(response.status_code)
