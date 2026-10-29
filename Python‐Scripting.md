@@ -81,7 +81,7 @@ count = 0  # Initializes a counter to track the number of blocked IP addresses
 
 # Send an HTTP GET request to download the log file
 response = requests.get(
-    'https://public.karat.io/content/test/test_log.txt'
+    'https://github.com/SeshadriRC/python-for-devops/blob/main/Log-files/test_log.txt'
 )
 
 # Check whether the HTTP request was successful
