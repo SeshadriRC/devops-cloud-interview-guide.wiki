@@ -203,6 +203,9 @@ If the library is not installed, run:
 python3 -m pip install requests
 ```
 
+# Display the names available inside the requests module
+# print(dir(requests))
+
 ## DevOps Use Cases
 
 - Download application logs from HTTP endpoints.
