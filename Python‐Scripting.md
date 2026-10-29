@@ -1,6 +1,6 @@
 [Disk Usage Monitoring](https://github.com/SeshadriRC/python-for-devops/wiki/Python%E2%80%90Scripting#disk-usage-monitoring)
 
-[File processing — Count Blocked IP Addresses from a Log File]()
+[File processing — Count Blocked IP Addresses from a Log File](https://github.com/SeshadriRC/devops-cloud-interview-guide/wiki/Python%E2%80%90Scripting#file-processing--count-blocked-ip-addresses-from-a-log-file)
 
 
 # Disk Usage Monitoring
