@@ -1,1 +1,2 @@
 - [Jenkins Slack Integration](https://github.com/SeshadriRC/3-Tier-DevSecOps-Mega-Project/blob/main/Jenkins%20Slack%20Setup.pdf)
+     - [my-practice](https://github.com/SeshadriRC/documentation/blob/main/CICD/Jenkins-slack.md)
