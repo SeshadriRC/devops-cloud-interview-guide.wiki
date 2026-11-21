@@ -14,18 +14,16 @@
 - [End-to-End-CICD](https://github.com/SeshadriRC/end-to-end)
 - [abhi-cicd-java-argo](https://github.com/SeshadriRC/Jenkins-Zero-To-Hero/tree/main/java-maven-sonar-argocd-helm-k8s)
 
+## Docker
+- [Important concepts](https://github.com/SeshadriRC/Docker-Zero-to-Hero/blob/main/important-concepts.md)
+
 ## Kubernetes
 
 - [Important concepts](https://github.com/SeshadriRC/Kubernetes-Zero-to-Hero/blob/main/Important-concepts.md)
 
-## Docker
-- [Important concepts](https://github.com/SeshadriRC/Docker-Zero-to-Hero/blob/main/important-concepts.md)
-
-
 ## Observability
 
 - [Prometheus-Grafana-Installation-on-Kubernetes](https://github.com/SeshadriRC/DevOps-Docs/blob/main/Prometheus&Grafana/Prometheus&Grafan.md)
-
 
 ## Shell scripting
 
