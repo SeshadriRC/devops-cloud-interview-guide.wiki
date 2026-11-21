@@ -16,7 +16,7 @@
 
 ## Kubernetees
 
-- [Three-tier-deployment](https://github.com/SeshadriRC/documentation/tree/main/kubernetes/three-tire-deployment)
+- [Important concepts](https://github.com/SeshadriRC/Kubernetes-Zero-to-Hero/blob/main/Important-concepts.md)
 
 ## Docker
 - [Important concepts](https://github.com/SeshadriRC/Docker-Zero-to-Hero/blob/main/important-concepts.md)
