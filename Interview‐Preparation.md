@@ -6,7 +6,7 @@
 
 ## Ansible
 
-- [Important Concepts](https://github.com/SeshadriRC/ansible-zero-to-hero)
+- [Important Concepts](https://github.com/SeshadriRC/ansible-zero-to-hero/blob/main/Important-concepts.md)
 - [500-VM-Monitor](https://github.com/SeshadriRC/devops-cloud-interview-guide/blob/main/01-Ansible/Projects/VM-monitor.md)
 - [Oracle-DB patching and User creation](https://github.com/SeshadriRC/documentation/tree/main/Ansible/My-Activities)
 
