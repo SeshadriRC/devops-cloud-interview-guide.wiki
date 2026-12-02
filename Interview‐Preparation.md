@@ -27,6 +27,10 @@
 
 - [Prometheus-Grafana-Installation-on-Kubernetes](https://github.com/SeshadriRC/DevOps-Docs/blob/main/Prometheus&Grafana/Prometheus&Grafan.md)
 
+   ### Grafana
+
+    - [Important-concepts](https://github.com/SeshadriRC/observability-zero-to-hero/blob/main/Grafana/Important-concepts.md)
+
 ## Shell scripting
 
 - [Important commands use cases](https://github.com/SeshadriRC/shell-scripting-projects/blob/main/my-preparation.md)
