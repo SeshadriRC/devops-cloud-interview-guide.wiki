@@ -23,6 +23,10 @@
 
 - [Important concepts](https://github.com/SeshadriRC/Kubernetes-Zero-to-Hero/blob/main/Important-concepts.md)
 
+## Networking
+
+- [Important-concepts](https://github.com/SeshadriRC/a-to-z-of-networking/blob/main/Concepts/Important-concepts.md)
+
 ## Observability
 
 - [Prometheus-Grafana-Installation-on-Kubernetes](https://github.com/SeshadriRC/DevOps-Docs/blob/main/Prometheus&Grafana/Prometheus&Grafan.md)
