@@ -11,6 +11,10 @@
 - [500-VM-Monitor](https://github.com/SeshadriRC/devops-cloud-interview-guide/blob/main/01-Ansible/Projects/VM-monitor.md)
 - [Oracle-DB patching and User creation](https://github.com/SeshadriRC/documentation/tree/main/Ansible/My-Activities)
 
+## Certificates
+
+- [About Certificate between Vault and Jenkins](https://github.com/SeshadriRC/Jenkins-Basics-To-Production/blob/main/hashicorp-vault-integration/vault-tls-certificates-explained.md) 
+
 ## CICD
 
 - [Jenkins-important-concepts](https://github.com/SeshadriRC/Jenkins-Basics-To-Production/blob/main/Important-concepts.md)
